@@ -6,11 +6,11 @@
 [![React](https://img.shields.io/badge/React-19%2B-61DAFB.svg)](https://react.dev/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Orchestration: LangGraph](https://img.shields.io/badge/Orchestration-LangGraph-orange.svg)](https://github.com/langchain-ai/langgraph)
-[![Live Demo](https://img.shields.io/badge/🚀%20Live%20Demo-Render-blueviolet)](https://enterprise-ai-analyst.onrender.com)
+[![Live Demo](https://img.shields.io/badge/🚀%20Live%20Demo-Render-blueviolet)](https://paladin-ai.onrender.com/)
 
 > **Tagline:** An autonomous, multi-modal enterprise intelligence guardian that queries, analyzes, and visualizes unstructured documents (PDF, DOCX) and structured databases (CSV, SQLite) simultaneously using natural language.
 
-### 🌐 [**→ Try the Live Demo: enterprise-ai-analyst.onrender.com**](https://enterprise-ai-analyst.onrender.com)
+### 🌐 [**→ Try the Live Demo: paladin-ai.onrender.com**](https://paladin-ai.onrender.com/)
 
 ⚠️ Note: The free tier instance spins down after 15 minutes of inactivity. First request may take 30–60 seconds to wake up.
 
@@ -192,7 +192,7 @@ docker-compose up --build
 ### ☁️ Live Deployment (Render.com)
 The app is deployed and live at:
 
-> **🚀 [https://enterprise-ai-analyst.onrender.com](https://enterprise-ai-analyst.onrender.com)**
+> **🚀 [https://paladin-ai.onrender.com/](https://paladin-ai.onrender.com/)**
 
 > ⚠️ **Note:** The free tier instance spins down after 15 minutes of inactivity. First request may take 30–60 seconds to wake up.
 
